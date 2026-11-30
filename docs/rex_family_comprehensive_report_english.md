@@ -1,6 +1,6 @@
 # REX Growth & Income ETF Family - Comprehensive Analysis Report
 
-**Generated:** November 23, 2026 at 15:51:16
+**Generated:** November 30, 2026 at 16:56:19
 
 ## Executive Summary
 
@@ -13,46 +13,11 @@ This analysis compares REX ETFs directly with their underlying assets, including
 
 ### Key Highlights
 
-- **Best Total Return:** TSII (13.45%)
-- **Highest Dividend Yield:** NVII (53.12%)
-- **Best Risk-Adjusted Return:** TSII (Sharpe Ratio: 0.399)
+- **Best Total Return:** TSII (26.68%)
+- **Highest Dividend Yield:** TSII (53.86%)
+- **Best Risk-Adjusted Return:** TSII (Sharpe Ratio: 0.926)
 
 ## Individual ETF Analysis vs Underlying Assets
-
-### NVII - REX NVDA Growth & Income ETF
-
-**Sector:** Technology/AI  
-**Underlying Asset:** NVDA (NVIDIA Corporation)  
-**Investment Theme:** Core AI revolution leader and semiconductor champion
-
-**REX ETF Performance:**
-- Current Price: $15.63
-- Total Return (incl. dividends): -4.17%
-- Annualized Return: -8.10%
-- Dividend Yield: 53.12%
-- Volatility: 77.00%
-- Sharpe Ratio: -0.164
-- Maximum Drawdown: -51.28%
-- Estimated Leverage: 1.20x
-- Excess Return vs Underlying: +19.16%
-
-**Dividend Distribution:**
-- Weekly Dividend Payments: 26
-- Average Weekly Dividend: $0.220
-- Dividend Consistency Score: 59.2%
-
-**Underlying Asset Performance (NVDA):**
-- Total Return (incl. dividends): -23.15%
-- Annualized Return: -40.69%
-- Dividend Yield: 0.46%
-- Volatility: 63.80%
-- Sharpe Ratio: -0.708
-- Maximum Drawdown: -47.53%
-
-**REX Strategy Value-Add:**
-- Income Enhancement: +52.7% yield advantage
-- Risk Management: Better drawdown profile
-- Total Return Premium: +19.2% excess return
 
 ### TSII - REX TSLA Growth & Income ETF
 
@@ -61,33 +26,68 @@ This analysis compares REX ETFs directly with their underlying assets, including
 **Investment Theme:** EV revolution leader and autonomous technology pioneer
 
 **REX ETF Performance:**
-- Current Price: $12.54
-- Total Return (incl. dividends): 13.45%
-- Annualized Return: 28.46%
-- Dividend Yield: 52.36%
-- Volatility: 60.09%
-- Sharpe Ratio: 0.399
-- Maximum Drawdown: -29.24%
-- Estimated Leverage: 1.09x
-- Excess Return vs Underlying: +24.41%
+- Current Price: $13.21
+- Total Return (incl. dividends): 26.68%
+- Annualized Return: 59.89%
+- Dividend Yield: 53.86%
+- Volatility: 59.80%
+- Sharpe Ratio: 0.926
+- Maximum Drawdown: -29.20%
+- Estimated Leverage: 1.08x
+- Excess Return vs Underlying: +27.20%
 
 **Dividend Distribution:**
 - Weekly Dividend Payments: 26
-- Average Weekly Dividend: $0.152
-- Dividend Consistency Score: 67.8%
+- Average Weekly Dividend: $0.147
+- Dividend Consistency Score: 71.2%
 
 **Underlying Asset Performance (TSLA):**
-- Total Return (incl. dividends): -10.96%
-- Annualized Return: -20.57%
+- Total Return (incl. dividends): -0.52%
+- Annualized Return: -1.02%
 - Dividend Yield: 0.00%
-- Volatility: 54.70%
-- Sharpe Ratio: -0.458
-- Maximum Drawdown: -32.52%
+- Volatility: 54.90%
+- Sharpe Ratio: -0.101
+- Maximum Drawdown: -29.86%
 
 **REX Strategy Value-Add:**
-- Income Enhancement: +52.4% yield advantage
+- Income Enhancement: +53.9% yield advantage
 - Risk Management: Lower drawdown profile
-- Total Return Premium: +24.4% excess return
+- Total Return Premium: +27.2% excess return
+
+### NVII - REX NVDA Growth & Income ETF
+
+**Sector:** Technology/AI  
+**Underlying Asset:** NVDA (NVIDIA Corporation)  
+**Investment Theme:** Core AI revolution leader and semiconductor champion
+
+**REX ETF Performance:**
+- Current Price: $14.57
+- Total Return (incl. dividends): -14.48%
+- Annualized Return: -26.68%
+- Dividend Yield: 47.84%
+- Volatility: 78.57%
+- Sharpe Ratio: -0.397
+- Maximum Drawdown: -51.24%
+- Estimated Leverage: 1.22x
+- Excess Return vs Underlying: +17.37%
+
+**Dividend Distribution:**
+- Weekly Dividend Payments: 26
+- Average Weekly Dividend: $0.205
+- Dividend Consistency Score: 77.3%
+
+**Underlying Asset Performance (NVDA):**
+- Total Return (incl. dividends): -31.70%
+- Annualized Return: -53.06%
+- Dividend Yield: 0.44%
+- Volatility: 64.41%
+- Sharpe Ratio: -0.894
+- Maximum Drawdown: -47.53%
+
+**REX Strategy Value-Add:**
+- Income Enhancement: +47.4% yield advantage
+- Risk Management: Better drawdown profile
+- Total Return Premium: +17.4% excess return
 
 
 ## REX Strategy Framework
