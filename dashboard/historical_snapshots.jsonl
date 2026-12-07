@@ -14,3 +14,4 @@
 {"timestamp": "2026-11-16 14:14:48", "nvii_price": 16.06999969482422, "nvda_price": 162.85000610351562, "nvii_dividend_yield": 0.4966660630171359, "nvii_volatility": 0.5669932009910672, "sharpe_ratio": 0.7965987285696778, "alerts_count": 2}
 {"timestamp": "2026-11-23 15:51:22", "nvii_price": 11.274999618530273, "nvda_price": 125.52999877929688, "nvii_dividend_yield": 0.5455151825456968, "nvii_volatility": 0.7664678099121659, "sharpe_ratio": 0.6530152683164264, "alerts_count": 3}
 {"timestamp": "2026-11-30 16:56:23", "nvii_price": 14.359999656677246, "nvda_price": 150.49000549316406, "nvii_dividend_yield": 0.48534160463044174, "nvii_volatility": 1.4516140817411693, "sharpe_ratio": 0.3033461924689134, "alerts_count": 2}
+{"timestamp": "2026-12-07 17:27:57", "nvii_price": 13.109999656677246, "nvda_price": 138.80999755859375, "nvii_dividend_yield": 0.5022376082254877, "nvii_volatility": 1.4677790932864139, "sharpe_ratio": 0.311516637835272, "alerts_count": 2}

@@ -1,5 +1,5 @@
 
-**Update Date:** 2026-11-30 16:57:09
+**Update Date:** 2026-12-07 17:28:37
 - ✅ Interactive HTML dashboard (`dashboard/index.html`)
 - ✅ Historical data snapshots (`dashboard/historical_snapshots.jsonl`)
 - ✅ NVII vs NVDA comparison (`docs/nvii_nvda_returns_comparison.md`)
